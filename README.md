@@ -1,8 +1,8 @@
 <img src="assets/icon-512.png" alt="Headroom Desk" width="96" height="96">
 
-# Headroom Desk options calculators (MCP server)
+# Headroom Desk trading calculators (MCP server)
 
-Exact options arithmetic for AI assistants: P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered call, cash-secured put, covered-call roll and annualized return. A free remote MCP server, read-only, no sign-in, nothing stored.
+Exact trading arithmetic for AI assistants, 24 tools: options P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered calls and cash-secured puts; stock average cost and stock P/L; CME futures tick value; dividend income with DRIP; crypto trade P/L after fees; prop-firm consistency, payout and drawdown checks by each firm's published rules; position size, margin, BTC perpetual liquidation price, funding cost and forex lot size; US intraday margin deadlines and cash-account violations. A free remote MCP server, read-only, no sign-in, nothing stored.
 
 **Endpoint:** `https://headroomdesk.com/mcp` (Streamable HTTP, JSON-RPC 2.0, no authentication)
 **Docs:** https://headroomdesk.com/mcp-server/
@@ -34,6 +34,22 @@ Exact options arithmetic for AI assistants: P/L at expiry and breakevens for up 
 | `cash_secured_put` | Cash secured, breakeven and return on cash, with per-year figures. |
 | `covered_call_roll` | What a roll adds or takes away, the new breakeven and the return if called at the new strike. |
 | `annualized_return` | A return over any number of days as simple and compounded per-year figures, beside the period return. |
+| `call_vs_put` | For one strike and both premiums: the four positions (long/short call, long/short put) at expiry, with breakevens and P/L at chosen prices. |
+| `stock_average_cost` | Average cost per share across purchases (fees optional), and the shares at a price that bring the average to a chosen figure. |
+| `stock_profit` | Profit or loss on a stock trade after fees, the return on cost and the break-even sale price. |
+| `crypto_trade_pnl` | P/L of a spot coin purchase and sale after percentage fees, and the break-even sale price. |
+| `dividend_reinvestment` | Dividend income and value over 1-50 years, reinvested (DRIP) and taken as cash, side by side. |
+| `futures_contract_pnl` | For 16 CME contracts: move in ticks and points, P/L per contract and in total, and how many ticks a loss room covers. |
+| `prop_firm_consistency_check` | Largest day as a share of the net gain against a firm's consistency rule, and the gain needed for it to fit. |
+| `futures_prop_payout_check` | Whether an Apex or Topstep account can request a payout now, and the most it can request. |
+| `prop_firm_drawdown` | Room left before FTMO or FundedNext Stellar daily and maximum loss rules break, or a custom rule. |
+| `intraday_margin_deadlines` | The 5th and 15th business-day dates after an intraday margin deficit (FINRA Rule 4210 from 4 June 2026) and the small-deficit test. |
+| `cash_account_violation_check` | Good faith, freeriding and cash liquidation violations in a list of cash-account trades (T+1 on NYSE business days). |
+| `position_size` | Position size from the share of the account accepted as a loss at the stop. |
+| `forex_lot_size` | Forex or gold lot size from the risk and the stop in pips, with pip value per lot. |
+| `margin_and_leverage` | Initial margin at a leverage, the largest size a balance can open, and leverage on equity. |
+| `liquidation_price` | Isolated BTC perpetual liquidation price on Binance USD-M, Bybit or Delta Exchange India, by each venue's published formula. |
+| `funding_cost` | Cost of holding a perpetual (funding) or a forex position (swap) over days. |
 
 No quote, interest rate, dividend yield or volatility is built in: tools that need them ask for them. When an input has no answer (a loss over 100%, a date after expiry, a price no volatility can produce), the tool returns a message, never a number.
 
@@ -46,8 +62,8 @@ What every answer carries:
 
 | Path | What it is |
 |---|---|
-| `src/headroom_calc_v1.js` | The engine (HeadroomCalc v1.1.0), the same file the web calculators load. Money in exact $0.0001 ticks. |
-| `src/mcp_server.js` | The MCP server. The Worker concatenates it after the engine. |
+| `src/headroom_calc_v1.js` | The options engine (HeadroomCalc v1.1.0), the same file the web calculators load. Money in exact $0.0001 ticks. |
+| `src/mcp_server.js` | The MCP server as first published (v1.0.1, the 8 options tools). The 16 tools added in v1.2.0 (2026-12-01) run on the same engines as the web calculators on headroomdesk.com, each tested on every deploy; their source is not in this repository yet. |
 | `reference/headroom_calc_reference_v1.py` | An independent Python reference of the same arithmetic. |
 | `reference/build_vectors_v1.py` | Checks the reference against published anchors (for example Hull's 4.76 / 0.81 Black-Scholes example) and writes the test vectors. |
 | `tests/headroom_calc_vectors_v1.json` | 3,123 test cases from the reference. |
