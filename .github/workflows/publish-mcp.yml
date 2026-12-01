@@ -1,0 +1,26 @@
+# Publishes server.json to the official MCP Registry under io.github.headroomdesk/* using GitHub OIDC
+# (the interactive login cannot read organization roles; OIDC proves the run belongs to the headroomdesk org).
+# No secrets or tokens are used. Run by hand: Actions > Publish to MCP Registry > Run workflow.
+name: Publish to MCP Registry
+on:
+  workflow_dispatch:
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: |
+          curl -sSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar xz mcp-publisher
+          ./mcp-publisher --help | head -3
+      - name: Validate
+        run: ./mcp-publisher validate
+      - name: Log in (GitHub OIDC)
+        run: ./mcp-publisher login github-oidc
+      - name: Publish
+        run: ./mcp-publisher publish
+      - name: Check the registry
+        run: curl -s "https://registry.modelcontextprotocol.io/v0/servers?search=headroomdesk" | python3 -c "import json,sys; d=json.load(sys.stdin); print([(s['server']['version'], s['_meta']['io.modelcontextprotocol.registry/official']['isLatest']) for s in d['servers']])"
