@@ -9,6 +9,7 @@ Exact trading arithmetic for AI assistants, 24 tools: options P/L at expiry and 
 **Official MCP Registry:** `io.github.headroomdesk/calculators`
 
 [![headroomdesk/calculators MCP server](https://glama.ai/mcp/servers/headroomdesk/calculators/badges/score.svg)](https://glama.ai/mcp/servers/headroomdesk/calculators)
+[![Headroom Desk trading calculators — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-headroomdesk-calculators?utm_source=badge)
 
 ## Add it to your assistant
 
