@@ -11,7 +11,7 @@ Prop firm rules are easy to get wrong in your head: a trailing floor moves, a da
 
 | The trader asks | Tool |
 |---|---|
-| "How much can I lose today / before I fail?" "How big can my next trade be with a 20-pip stop?" | `prop_firm_drawdown` |
+| "How much can I lose today / before I fail?" "How big can my next trade be with a stop of 20 pips?" | `prop_firm_drawdown` |
 | "Does my biggest day break the consistency rule?" "How much more do I need before I can withdraw?" | `prop_firm_consistency_check` |
 | "Can I request a payout on my Apex / Topstep account, and how much?" | `futures_prop_payout_check` |
 | "How many ticks of room is that on MNQ / ES?" | `futures_contract_pnl` |
