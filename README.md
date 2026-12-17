@@ -11,6 +11,10 @@ Exact trading arithmetic for AI assistants, 24 tools: options P/L at expiry and 
 [![headroomdesk/calculators MCP server](https://glama.ai/mcp/servers/headroomdesk/calculators/badges/score.svg)](https://glama.ai/mcp/servers/headroomdesk/calculators)
 [![Headroom Desk trading calculators — listed on Serverdex](https://serverdex.io/brand/badge.svg)](https://serverdex.io/server/io-github-headroomdesk-calculators?utm_source=badge)
 
+## Claude plugin (skills + this connector)
+
+The [`plugin/`](plugin/) folder packages five skills that tell Claude when to use each calculator, together with this server. In Claude Code: `/plugin marketplace add headroomdesk/calculators`, then `/plugin install headroom-desk@headroom-desk`. In Claude (web, desktop) and Cowork it is listed in the connectors directory as [Headroom Desk trading calculators](https://claude.ai/directory/connectors/headroom-desk-options-calculators).
+
 ## Add it to your assistant
 
 | Client | How |
