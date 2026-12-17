@@ -18,5 +18,8 @@
     "futures",
     "calculator"
   ],
-  "privacyPolicyUrl": "https://headroomdesk.com/privacy/"
+  "privacyPolicyUrl": "https://headroomdesk.com/privacy/",
+  "supportUrl": "mailto:desk@headroomdesk.com",
+  "termsOfServiceUrl": "https://headroomdesk.com/terms/",
+  "documentationUrl": "https://headroomdesk.com/mcp-server/"
 }
