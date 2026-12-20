@@ -5,7 +5,7 @@ description: Use when someone asks for the P/L, breakevens, max gain or max loss
 
 # Options trade math
 
-Option payoffs with several legs are where in-conversation arithmetic slips. Use the Headroom Desk calculators for exact numbers.
+For option payoffs with several legs, the Headroom Desk calculators give exact numbers with the method shown.
 
 ## Which tool
 

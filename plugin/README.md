@@ -4,7 +4,7 @@ Exact trading arithmetic inside Claude. This plugin pairs five skills with the H
 
 ## What it contains
 
-- **Connector:** the remote MCP server at `https://headroomdesk.com/mcp` (Streamable HTTP, no sign-in, read-only). 24 tools. No market data is fetched and nothing you type is stored; usage is counted only by tool name, client name and date. Privacy policy: https://headroomdesk.com/privacy/
+- **Connector:** the remote MCP server at `https://headroomdesk.com/mcp` (Streamable HTTP, no sign-in, read-only). 29 tools. No market data is fetched and nothing you type is stored; usage is counted only by tool name, client name and date. Privacy policy: https://headroomdesk.com/privacy/
 - **Skills:**
   - `prop-firm-room`: loss-limit room, largest position inside it, consistency rules and payout checks for prop firm accounts.
   - `options-trade-math`: P/L and breakevens at expiry for up to 8 legs, model values before expiry, Black-Scholes value, Greeks, implied volatility, covered calls, cash-secured puts and rolls.
