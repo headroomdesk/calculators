@@ -13,9 +13,9 @@ Exact trading arithmetic and prop firm rules for AI assistants, 29 tools: option
 
 ## Claude plugin (skills + this connector)
 
-Since server 1.6.0 (22 December 2026) the same five skills are also served by the endpoint itself through the MCP Skills extension (protocol 2026-07-28), so clients that load skills from a server get them without installing the plugin. The files in `plugin/skills/` are the source; the server serves byte-identical copies.
+Since server 1.6.0 (22 December 2026) the same skills are also served by the endpoint itself through the MCP Skills extension (protocol 2026-07-28), so clients that load skills from a server get them without installing the plugin. The files in `plugin/skills/` are the source; the server serves byte-identical copies.
 
-The [`plugin/`](plugin/) folder packages five skills that tell Claude when to use each calculator, together with this server. In Claude Code: `/plugin marketplace add headroomdesk/calculators`, then `/plugin install headroom-desk@headroom-desk`. In Claude (web, desktop) and Cowork it is listed in the connectors directory as [Headroom Desk trading calculators](https://claude.ai/directory/connectors/headroom-desk-options-calculators).
+The [`plugin/`](plugin/) folder packages eight skills that tell Claude when to use each calculator, together with this server. In Claude Code: `/plugin marketplace add headroomdesk/calculators`, then `/plugin install headroom-desk@headroom-desk`. In Claude (web, desktop) and Cowork it is listed in the connectors directory as [Headroom Desk trading calculators](https://claude.ai/directory/connectors/headroom-desk-options-calculators).
 
 ## Add it to your assistant
 

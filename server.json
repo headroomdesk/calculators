@@ -3,7 +3,7 @@
   "name": "io.github.headroomdesk/calculators",
   "title": "Headroom Desk trading calculators",
   "description": "Prop firm loss room, US cash and margin account rules, position sizing and options math.",
-  "version": "1.6.0",
+  "version": "1.7.0",
   "websiteUrl": "https://headroomdesk.com/mcp-server/",
   "repository": {
     "url": "https://github.com/headroomdesk/calculators",

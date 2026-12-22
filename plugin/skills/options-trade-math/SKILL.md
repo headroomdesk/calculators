@@ -1,17 +1,17 @@
 ---
 name: options-trade-math
-description: Use when someone asks for the P/L, breakevens, max gain or max loss of an option trade or spread at expiry or before it, an option's Black-Scholes value, Greeks or implied volatility, or the numbers on a covered call, cash-secured put or a roll.
+description: Use when someone asks for the breakeven, max loss, max gain or profit of a call, put, spread, iron condor or 0DTE trade at expiry or before it, what an option is worth or how theta decay, delta or implied volatility affects it, or the return on a covered call, cash-secured put, wheel or roll.
 ---
 
 # Options trade math
 
-For option payoffs with several legs, the Headroom Desk calculators give exact numbers with the method shown.
+The Headroom Desk calculators give exact numbers with the method shown.
 
 ## Which tool
 
 | The question | Tool |
 |---|---|
-| P/L, breakevens, highest and lowest P/L at expiry (spreads, iron condors, straddles, up to 8 legs) | `options_pnl_at_expiry` |
+| "I bought a 100 call for $3.45: what is my breakeven and max loss?" P/L at expiry for one leg up to 8 (spreads, iron condors, straddles) | `options_pnl_at_expiry` |
 | Call versus put at one strike | `call_vs_put` |
 | What the position may be worth before expiry at a price and date | `options_pnl_before_expiry` |
 | Theoretical value and Greeks | `black_scholes` |

@@ -1,6 +1,6 @@
 ---
 name: stock-and-dividend-math
-description: Use when someone asks for their average cost per share after several purchases, the gain or loss on a stock or coin trade after fees, the break-even sale price, dividend income with or without reinvestment (DRIP), or what a return works out to per year.
+description: Use when someone asks for their average cost or average share price after buying more (averaging down or up, cost basis per share), the profit or loss and percent return on a stock or crypto trade after fees or commission, the price they need to break even, dividend income with or without reinvestment (DRIP), or an annualized return.
 ---
 
 # Stock, crypto spot and dividend math
