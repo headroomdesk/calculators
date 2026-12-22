@@ -1,6 +1,6 @@
 ---
 name: position-and-risk-sizing
-description: Use when someone asks how to calculate position size or lot size before entering a trade, how many shares, lots, coins or units for a 1% risk (or any percent or dollar amount) and a stop loss, how much they are risking per trade, the lot size for gold, forex pairs or MT5, what a pip is worth, the margin or leverage a position uses, the liquidation price of a BTC perpetual, or funding and swap costs.
+description: Use when someone asks how to calculate position size or lot size before entering a trade, how many shares, lots, coins or units for a 1% risk (or any percent or dollar amount) and a stop loss, how much they are risking per trade, the lot size for gold (XAUUSD), forex pairs or MT5, what a pip or a point is worth, the margin or leverage a position uses, the liquidation price of a BTC perpetual, or funding and swap costs.
 ---
 
 # Position and risk sizing
@@ -22,6 +22,8 @@ Sizing from a fixed risk is simple to state and easy to miscalculate under press
 ## Gather the inputs
 
 Account balance or risk amount, entry and stop (or stop distance), instrument or contract, leverage where it matters, and the venue for liquidation. Ask for anything missing; the server fetches no prices.
+
+On a funded or challenge account, ask which figure the percent is taken from: 1% of a $50,000 account is $500, but 1% of its $2,000 loss room is $20. Show both when the trader has not said; do not pick for them.
 
 ## Present the answer
 
