@@ -1,6 +1,6 @@
 ---
 name: prop-firm-room
-description: Use when a prop firm trader asks how much they can still lose today or before the account is breached, how the daily loss limit, daily drawdown, max drawdown or trailing drawdown is calculated (on balance or equity, end of day or intraday), where the floor or MLL is now, when the day resets, whether a trade or lot size fits a funded account or challenge, how far they are from passing, whether EAs, bots, copy trading, news trading, weekend holding, hedging or a VPS are allowed, or what a firm's rules are and whether they changed (FTMO, Apex, Topstep, FundedNext, FundingPips, E8 and similar firms).
+description: Use when a prop firm trader asks how much they can still lose today, or how much buffer or cushion is left before the account is breached, how the daily loss limit, daily drawdown, max drawdown or trailing drawdown is calculated (on balance or equity, end of day or intraday), where the floor or MLL is now, when the day resets, whether a trade or lot size fits a funded account or challenge, how far they are from passing, whether EAs, bots, copy trading, news trading, weekend holding, hedging or a VPS are allowed, or what a firm's rules are and whether they changed (FTMO, Apex, Topstep, FundedNext, FundingPips, E8 and similar firms).
 ---
 
 # Prop firm room and rules
