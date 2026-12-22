@@ -13,11 +13,11 @@ A consistency rule compares the biggest day with the total gain, so one large da
 |---|---|
 | "Did I break the consistency rule?" "How do I fix it?" "How much more do I need before I can withdraw?" | `prop_firm_consistency_check` |
 | "Can I request a payout on my Apex or Topstep account, and how much?" | `futures_prop_payout_check` |
-| "Does this firm have a consistency rule?" "Does it apply to the evaluation or only when funded?" "Did the payout rules change?" | `prop_firm_rules` |
+| "Does this firm have a consistency rule?" "Does it apply to the evaluation or only when funded?" "Did the payout rules change?" "What are the payout terms on FundingPips Zero or Flex?" | `prop_firm_rules` |
 
 ## Gather the inputs
 
-The firm and program (or `custom` with the percent), and the result of each trading day since the last payout. For a payout also the balance and account size; a Topstep Express Funded Account balance starts at 0. Ask for missing days; never guess a rule or a balance.
+The firm and program (or `custom` with the percent), and the result of each trading day in the period the rule counts. That is often since the last payout, but FundingPips counts the whole life of the account; `prop_firm_rules` says which. For a payout also the balance and account size; a Topstep Express Funded Account balance starts at 0. Ask for missing days; never guess a rule or a balance.
 
 ## Present the answer
 
