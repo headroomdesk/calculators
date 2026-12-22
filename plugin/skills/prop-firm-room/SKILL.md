@@ -1,6 +1,6 @@
 ---
 name: prop-firm-room
-description: Use when a prop firm trader asks how much they can still lose today or before the account is breached, how the daily loss limit, daily drawdown, max drawdown or trailing drawdown is calculated (on balance or equity, end of day or intraday), where the floor or MLL is now, when the day resets, whether a trade or lot size fits a funded account or challenge, how far they are from passing, or what a firm's rules are and whether they changed (FTMO, Apex, Topstep, FundedNext, FundingPips, E8 and similar firms).
+description: Use when a prop firm trader asks how much they can still lose today or before the account is breached, how the daily loss limit, daily drawdown, max drawdown or trailing drawdown is calculated (on balance or equity, end of day or intraday), where the floor or MLL is now, when the day resets, whether a trade or lot size fits a funded account or challenge, how far they are from passing, whether EAs, bots, copy trading, news trading, weekend holding, hedging or a VPS are allowed, or what a firm's rules are and whether they changed (FTMO, Apex, Topstep, FundedNext, FundingPips, E8 and similar firms).
 ---
 
 # Prop firm room and rules
@@ -15,6 +15,7 @@ Prop firm rules have moving parts: a trailing floor moves, a daily limit resets 
 | "How big can my next trade be with a stop of 20 pips?" | `pre_trade_check` |
 | "Is this trade within my firm's limits?" "Can I open 3 lots here with this stop?" "What is left if my stop is hit?" | `pre_trade_check` |
 | "What are FundedNext's rules?" "When does my FTMO day reset in my time?" "Did Topstep change anything?" | `prop_firm_rules` |
+| "Can I use an EA on FundedNext?" "Can I copy trades between my Apex accounts?" "Can I hold over the weekend?" "Is news trading allowed?" | `prop_firm_allowed` |
 | "Where is my Apex trailing drawdown / Topstep MLL now?" "How many MNQ contracts fit above it with a 40-tick stop?" | `futures_prop_room` |
 | "How many ticks of room is that on MNQ / ES?" | `futures_contract_pnl` |
 | "How far am I from passing my challenge?" "How many days do I still need?" | `challenge_progress` |
@@ -32,6 +33,6 @@ If the trader supplies the balance and equity, or asks you to take them from the
 3. Show the inputs you used, so they can check them.
 4. Give the `page` link from the result: it shows the method and the firm's own page with the date the rule was read.
 
-`prop_firm_rules` covers loss limits, resets, consistency and payouts only. For whether EAs, trade copiers, news trading, overnight or weekend holding are allowed, say these calculators do not hold that rule and point to the firm's own rules page; never infer it.
+`prop_firm_rules` covers loss limits, resets, consistency and payouts. `prop_firm_allowed` covers EAs, copying, news, overnight and weekend holding, hedging, VPN and VPS for FTMO, FundedNext, FundingPips, Apex, Topstep and Lucid Trading. The answer often differs between the evaluation and the funded account, so ask which one the trader has if it matters, and give the date and the firm's page. When the answer is not stated, or the firm is not covered, say so and point to the firm's own rules page or support; never infer it.
 
 Firms change rules often. When a rule question depends on current rules, `prop_firm_rules` gives the rules as read from the firm's own pages with their dates, and the changes Headroom's rules watch has confirmed, so it can be more current than general knowledge. If the result's rule date is old, or the firm is not covered, say so and suggest checking the firm's own page. Never rank or recommend firms. This is arithmetic on the trader's numbers, not trading advice, and nothing here tells anyone whether to take a trade.

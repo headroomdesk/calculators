@@ -2,7 +2,7 @@
 
 # Headroom Desk trading calculators (MCP server)
 
-Exact trading arithmetic and prop firm rules for AI assistants, 29 tools: options P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered calls and cash-secured puts; stock average cost and stock P/L; CME futures tick value; dividend income with DRIP; crypto trade P/L after fees; prop-firm consistency, payout and drawdown checks, futures trailing drawdown room (Apex, Topstep), challenge progress and a pre-trade check by each firm's published rules; expectancy and risk of ruin; position size, margin, BTC perpetual liquidation price, funding cost and forex lot size; US intraday margin deadlines and cash-account violations. A free remote MCP server, read-only, no sign-in, nothing stored.
+Exact trading arithmetic and prop firm rules for AI assistants, 30 tools: options P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered calls and cash-secured puts; stock average cost and stock P/L; CME futures tick value; dividend income with DRIP; crypto trade P/L after fees; prop-firm consistency, payout and drawdown checks, futures trailing drawdown room (Apex, Topstep), challenge progress and a pre-trade check by each firm's published rules; expectancy and risk of ruin; position size, margin, BTC perpetual liquidation price, funding cost and forex lot size; US intraday margin deadlines and cash-account violations. A free remote MCP server, read-only, no sign-in, nothing stored.
 
 **Endpoint:** `https://headroomdesk.com/mcp` (Streamable HTTP, JSON-RPC 2.0, no authentication)
 **Docs:** https://headroomdesk.com/mcp-server/
@@ -52,6 +52,7 @@ The [`plugin/`](plugin/) folder packages eight skills that tell Claude when to u
 | `prop_firm_drawdown` | Room left before FTMO, FundedNext Stellar, FundingPips 2 Step Standard or E8 One daily and maximum loss rules break, or a custom rule. |
 | `pre_trade_check` | One planned trade against a prop firm account's loss rules: room left, largest size inside it, whether a planned size fits, room left if the stop is hit, optional own risk rule, reward-to-risk. |
 | `prop_firm_rules` | A prop firm's current loss-limit, reset, consistency and payout rules as read from its own pages, with dates and links, plus changes confirmed by Headroom's rules watch. |
+| `prop_firm_allowed` | What FTMO, FundedNext, FundingPips, Apex, Topstep and Lucid Trading say about EAs and bots, copy trading, news trading, overnight and weekend holding, hedging, and VPN or VPS, by account type, with the firm's page and read date. |
 | `futures_prop_room` | Futures prop maximum loss floor and room: Apex PA end-of-day or intraday trailing drawdown, Topstep trailing or static Maximum Loss Limit, with contracts that fit a stop in ticks. |
 | `challenge_progress` | Gain still needed to pass a prop challenge, days left, room above the floor; Topstep Combine with its 55% rule. |
 | `expectancy_and_risk_of_ruin` | Expectancy, chance of a losing run and chance of reaching a loss limit (or a gain needed) first, from the trader's own figures. |
