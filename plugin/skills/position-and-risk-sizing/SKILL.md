@@ -1,6 +1,6 @@
 ---
 name: position-and-risk-sizing
-description: Use when someone asks how to calculate position size or lot size before entering a trade, how many shares, lots, coins or units for a 1% risk (or any percent or dollar amount) and a stop loss, how much they are risking per trade, the lot size for gold (XAUUSD), forex pairs or MT5, what a pip or a point is worth, the margin or leverage a position uses, the liquidation price of a BTC perpetual, or funding and swap costs.
+description: Use when someone asks how to calculate position size or lot size before entering a trade, how many shares, lots, coins or units for a 1% risk (or any percent or dollar amount) and a stop loss, how much they are risking per trade, the lot size for gold (XAUUSD), forex pairs or MT5, what a move in pips or points is worth, the margin or leverage a position uses, the liquidation price of a BTC perpetual, or funding and swap costs.
 ---
 
 # Position and risk sizing
