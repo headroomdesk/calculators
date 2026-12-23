@@ -1,7 +1,7 @@
 {
   "name": "headroom-desk",
   "displayName": "Headroom Desk trading calculators",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "Exact trading arithmetic in Claude: prop firm loss-limit room, consistency and payout checks, US cash-account and intraday margin rules, position and lot size, options P/L and Greeks, futures ticks and dividends. Skills tell Claude when to use each calculator; the connector does the math on the numbers you give it.",
   "author": {
     "name": "Headroom Desk",
