@@ -14,7 +14,7 @@ Prop firm rules have moving parts: a trailing floor moves, a daily limit resets 
 | "How much can I lose today?" "How far am I from a breach?" "Is my drawdown on balance or equity?" | `prop_firm_drawdown` |
 | "How big can my next trade be with a stop of 20 pips?" | `pre_trade_check` |
 | "Is this trade within my firm's limits?" "Can I open 3 lots here with this stop?" "What is left if my stop is hit?" | `pre_trade_check` |
-| "What are FundedNext's rules?" "When does my FTMO day reset in my time?" "Did Topstep change anything?" | `prop_firm_rules` |
+| "What are FundedNext's rules?" "How much is the Apex 50K trailing drawdown?" "When does my FTMO day reset in my time?" "Did Topstep change anything?" | `prop_firm_rules` |
 | "Can I use an EA on FundedNext?" "Can I copy trades between my Apex accounts?" "Can I hold over the weekend?" "Is news trading allowed?" | `prop_firm_allowed` |
 | "Where is my Apex trailing drawdown / Topstep MLL now?" "How many MNQ contracts fit above it with a 40-tick stop?" | `futures_prop_room` |
 | "How many ticks of room is that on MNQ / ES?" | `futures_contract_pnl` |
@@ -22,7 +22,9 @@ Prop firm rules have moving parts: a trailing floor moves, a daily limit resets 
 
 ## Gather the inputs
 
-Ask only for what the tool needs and the trader has not given: the firm and program (or `custom` with the percentages), initial balance, today's starting balance, current equity, and a stop if they want a size. For a pre-trade check, also the planned open price, stop, and the planned size if they have one; their own risk per trade and a price on the gain side are optional.  For a futures floor, the account size, balance and the highest end-of-day balance (or the peak balance on an intraday account); a Topstep Express Funded Account balance starts at 0. Never guess a balance or a rule.
+Ask only for what the tool needs and the trader has not given: the firm and program (or `custom` with the percentages), initial balance, today's starting balance, current equity, and a stop if they want a size. For a pre-trade check, also the planned open price, stop, and the planned size if they have one; their own risk per trade and a price on the gain side are optional.  For a futures floor, the account size, balance and the highest end-of-day balance (or the peak balance on an intraday account); a Topstep Express Funded Account balance starts at 0. Trailing limits elsewhere need a high too: the highest start-of-day balance for FTMO 1-Step or a custom trailing rule, and the highest closed balance for E8 One and FTMO Instant. Never guess a balance or a rule.
+
+If a result has a `missing` field, the floor depends on a figure the trader has not given. Ask for that figure and call the tool again; do not state a room, floor or size for an assumed high.
 
 If the trader supplies the balance and equity, or asks you to take them from their own connected prop firm or broker account, use those numbers and say where each came from. These calculators never see the account themselves.
 

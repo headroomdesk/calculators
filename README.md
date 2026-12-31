@@ -2,7 +2,7 @@
 
 # Headroom Desk trading calculators (MCP server)
 
-Exact trading arithmetic and prop firm rules for AI assistants, 32 tools: options P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered calls and cash-secured puts; stock average cost and stock P/L; CME futures tick value; dividend income with DRIP; crypto trade P/L after fees; prop-firm consistency, payout and drawdown checks, futures trailing drawdown room (Apex, Topstep), challenge progress and a pre-trade check by each firm's published rules; expectancy and risk of ruin; position size, margin, BTC perpetual liquidation price, funding cost and forex lot size; US intraday margin deadlines and cash-account violations. A free remote MCP server, read-only, no sign-in, nothing stored.
+Exact trading arithmetic and prop firm rules for AI assistants, 30 tools: options P/L at expiry and breakevens for up to 8 legs, Black-Scholes value, Greeks and implied volatility, covered calls and cash-secured puts; stock average cost and stock P/L; CME futures tick value; dividend income with DRIP; crypto trade P/L after fees; prop-firm consistency, payout and drawdown checks, futures trailing drawdown room (Apex, Topstep), challenge progress and a pre-trade check by each firm's published rules; expectancy and risk of ruin; position size, margin, BTC perpetual liquidation price, funding cost and forex lot size; US intraday margin deadlines and cash-account violations. A free remote MCP server, read-only, no sign-in, nothing stored.
 
 **Endpoint:** `https://headroomdesk.com/mcp` (Streamable HTTP, JSON-RPC 2.0, no authentication)
 **Docs:** https://headroomdesk.com/mcp-server/
@@ -62,8 +62,6 @@ The [`plugin/`](plugin/) folder packages eight skills that tell Claude when to u
 | `forex_lot_size` | Forex or gold lot size from the risk and the stop in pips, with pip value per lot. |
 | `margin_and_leverage` | Initial margin at a leverage, the largest size a balance can open, and leverage on equity. |
 | `liquidation_price` | Isolated BTC perpetual liquidation price on Binance USD-M, Bybit or Delta Exchange India, by each venue's published formula. For Bybit and Delta you give the maintenance rate the venue shows. |
-| `delta_trade_cost` | A BTCUSD trade on Delta Exchange India: fee, 18% GST and funding together, the break-even price, and the result after all costs. |
-| `delta_option_settlement` | What a BTC option on Delta Exchange India pays at expiry on the 30-minute average, after premium, fee and GST, and the average needed to break even. |
 | `funding_cost` | Cost of holding a perpetual (funding) or a forex position (swap) over days. |
 
 No quote, interest rate, dividend yield or volatility is built in: tools that need them ask for them. When an input has no answer (a loss over 100%, a date after expiry, a price no volatility can produce), the tool returns a message, never a number.

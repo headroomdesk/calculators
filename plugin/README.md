@@ -4,7 +4,7 @@ Exact trading arithmetic inside Claude. This plugin pairs eight skills with the 
 
 ## What it contains
 
-- **Connector:** the remote MCP server at `https://headroomdesk.com/mcp` (Streamable HTTP, no sign-in, read-only). 29 tools. No market data is fetched and nothing you type is stored; usage is counted only by tool name, client name and date. Privacy policy: https://headroomdesk.com/privacy/
+- **Connector:** the remote MCP server at `https://headroomdesk.com/mcp` (Streamable HTTP, no sign-in, read-only). 30 tools. No market data is fetched and nothing you type is stored; usage is counted only by tool name, client name and date. Privacy policy: https://headroomdesk.com/privacy/
 - **Skills:**
   - `prop-firm-room`: loss-limit room, the largest position inside it, the distance to a pass, and firms' current rules.
   - `prop-firm-consistency-and-payout`: consistency rule and payout checks from the daily results.
